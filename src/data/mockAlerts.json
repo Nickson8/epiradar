@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "severity": "critical",
+    "message": "Aumento de 45% nos casos de Dengue no bairro Cidade Aracy na última semana.",
+    "date": "2026-05-10"
+  },
+  {
+    "id": 2,
+    "severity": "warning",
+    "message": "Hospitalizações por COVID-19 próximas a 80% da capacidade na UPA Santa Felícia.",
+    "date": "2026-05-11"
+  },
+  {
+    "id": 3,
+    "severity": "info",
+    "message": "Campanha de vacinação contra Influenza iniciada em todas as UBSs do município.",
+    "date": "2026-05-09"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  { "name": "UPA Vila Prado", "lat": -22.028, "lng": -47.902, "cases": 120 },
+  { "name": "UPA Santa Felícia", "lat": -21.995, "lng": -47.915, "cases": 250 },
+  { "name": "UPA Cidade Aracy", "lat": -22.065, "lng": -47.880, "cases": 410 },
+  { "name": "Santa Casa de São Carlos", "lat": -22.015, "lng": -47.891, "cases": 320 },
+  { "name": "Hospital Universitário (HU-UFSCar)", "lat": -21.985, "lng": -47.882, "cases": 180 },
+  { "name": "UBS Redenção", "lat": -22.010, "lng": -47.925, "cases": 45 },
+  { "name": "USF Aracy Equipe II", "lat": -22.072, "lng": -47.875, "cases": 85 }
+]

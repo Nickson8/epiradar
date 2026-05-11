@@ -1,0 +1,47 @@
+[
+  {
+    "ageGroup": "0-9",
+    "male": 116,
+    "female": 126
+  },
+  {
+    "ageGroup": "10-19",
+    "male": 152,
+    "female": 155
+  },
+  {
+    "ageGroup": "20-29",
+    "male": 323,
+    "female": 331
+  },
+  {
+    "ageGroup": "30-39",
+    "male": 403,
+    "female": 410
+  },
+  {
+    "ageGroup": "40-49",
+    "male": 387,
+    "female": 413
+  },
+  {
+    "ageGroup": "50-59",
+    "male": 306,
+    "female": 309
+  },
+  {
+    "ageGroup": "60-69",
+    "male": 202,
+    "female": 203
+  },
+  {
+    "ageGroup": "70-79",
+    "male": 106,
+    "female": 106
+  },
+  {
+    "ageGroup": "80+",
+    "male": 57,
+    "female": 56
+  }
+]

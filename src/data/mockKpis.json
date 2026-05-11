@@ -1,0 +1,10 @@
+{
+  "totalCases": { "value": 3450, "variation": 12.5 },
+  "currentCases": { "value": 142, "variation": 45.0 },
+  "totalHospitalizations": { "value": 180, "variation": -5.2 },
+  "currentHospitalizations": { "value": 12, "variation": 10.0 },
+  "deaths": { "value": 5, "variation": -20.0 },
+  "incidenceRate": { "value": 1350.2, "variation": 11.0 },
+  "prevalenceRate": { "value": 2.1, "variation": 0.5 },
+  "lethalityRate": { "value": 0.14, "variation": -5.0 }
+}
